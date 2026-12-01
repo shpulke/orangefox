@@ -21,7 +21,7 @@ export const commandAliases = {
     'send': 'pay',
 
     'ping': 'ping',
-    'help': 'help',
+    '/help': 'help',
     'h': 'help',
     'info': 'help',
 
@@ -70,7 +70,7 @@ export const commandAliases = {
     'greroll': 'greroll',
     'groll': 'greroll',
 
-    'ticket': 'ticket',
+    '/ticket': '/ticket',
     't': 'ticket',
     'new': 'ticket',
 
