@@ -10,7 +10,7 @@ export const commandAliases = {
 
     '/dep': 'deposit',
     '/with': 'withdraw',
-    '/работать': 'работать',
+    'work': 'work',
     'daily': 'daily',
     'gamble': 'gamble',
     'bet': 'gamble',
